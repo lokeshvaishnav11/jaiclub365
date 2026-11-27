@@ -35,9 +35,9 @@ const mysql = require('mysql2/promise');
 
 const connection = mysql.createPool({
   host: '127.0.0.1',  // or '127.0.0.1'
-  user: 'avaitorgame',
-  password: 'ApnaStrongPassword',
-  database: 'gameavitor'
+  user: 'pakav',
+  password: 'Pakav@2026#Secure',
+  database: 'pakav'
 });
 
 //8888877777
